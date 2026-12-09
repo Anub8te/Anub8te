@@ -87,8 +87,8 @@ anime & a little chaos
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Anub8te&show_icons=true&hide_border=true&bg_color=131521&title_color=E6E8F5&icon_color=8E94C9&text_color=8E94C9" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anub8te&layout=compact&hide_border=true&bg_color=131521&title_color=E6E8F5&text_color=8E94C9" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=anub8te&show_icons=true&hide_border=true&bg_color=131521&title_color=E6E8F5&icon_color=8E94C9&text_color=8E94C9" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anub8te&layout=compact&hide_border=true&bg_color=131521&title_color=E6E8F5&text_color=8E94C9" />
 
 </div>
 
